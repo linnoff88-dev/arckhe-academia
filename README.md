@@ -1,6 +1,12 @@
-# INEMA Academia
+﻿# INEMA Academia
 
-Plataforma educacional completa para o ensino fundamental (6° ao 9° ano), baseada na BNCC, com conteudo interativo, gamificacao e acompanhamento de progresso.
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
+
+
+Plataforma educacional completa para o ensino fundamental (6Â° ao 9Â° ano), baseada na BNCC, com conteudo interativo, gamificacao e acompanhamento de progresso.
 
 **URL de producao:** https://inemaacademia.vercel.app
 
@@ -10,7 +16,7 @@ Plataforma educacional completa para o ensino fundamental (6° ao 9° ano), base
 
 O INEMA Academia e uma plataforma de aprendizado online que oferece:
 
-- **Curriculo BNCC completo** do 6° ao 9° ano (Matematica, Ciencias, Historia, Geografia, Portugues, Ingles)
+- **Curriculo BNCC completo** do 6Â° ao 9Â° ano (Matematica, Ciencias, Historia, Geografia, Portugues, Ingles)
 - **Cursos extracurriculares** importados do INEMA Club (Empreendedorismo, IA, Design, Proposito de Vida)
 - **Conteudo rico** com artigos HTML ilustrados com SVG, exercicios e quizzes
 - **Gamificacao** com badges, ranking, XP e conquistas
@@ -44,55 +50,55 @@ O INEMA Academia e uma plataforma de aprendizado online que oferece:
 
 ```
 src/
-├── app/
-│   ├── (auth)/              # Login, registro, forgot-password
-│   │   ├── login/
-│   │   ├── register/
-│   │   └── forgot-password/
-│   ├── (platform)/          # Area logada (com layout de navegacao)
-│   │   ├── admin/           # Painel admin (materias, cursos, unidades, licoes, exercicios)
-│   │   ├── aluno/           # Dashboard aluno (progresso, badges, ranking, tarefas, tutor IA)
-│   │   ├── professor/       # Painel professor (turmas, alunos, relatorios, atribuicoes)
-│   │   ├── materias/        # Navegacao por materias > cursos > unidades > licoes
-│   │   ├── licao/[id]/      # Pagina de licao (artigo, video, exercicio, quiz)
-│   │   ├── avaliacao/[id]/  # Avaliacoes e provas
-│   │   └── perfil/          # Perfil do usuario (editar nome, foto, senha)
-│   ├── api/                 # API Routes
-│   │   ├── ai/chat/         # Endpoint do tutor IA (Claude)
-│   │   ├── assessments/     # CRUD de avaliacoes
-│   │   ├── progress/        # Registro de progresso (licao, curso, exercicio)
-│   │   └── push/            # Notificacoes push (subscribe, send)
-│   ├── auth/callback/       # Callback OAuth Supabase
-│   ├── explorar/            # Pagina publica de exploracao
-│   ├── sobre/               # Pagina "Sobre"
-│   ├── globals.css          # Estilos globais + variaveis CSS
-│   └── layout.tsx           # Root layout (fontes, providers, metadata)
-│
-├── components/
-│   └── ui/                  # 27 componentes shadcn/ui (button, card, dialog, etc.)
-│
-├── lib/
-│   ├── supabase/
-│   │   ├── server.ts        # Supabase client para Server Components/Actions
-│   │   └── client.ts        # Supabase client para Client Components
-│   ├── ai/                  # Integracao com Anthropic Claude
-│   ├── animations.ts        # Variantes Framer Motion
-│   ├── constants.ts         # Constantes do app
-│   ├── rate-limit.ts        # Rate limiting para APIs
-│   ├── sanitize.ts          # Sanitizacao de inputs
-│   └── utils.ts             # Utilitarios (cn, formatDate, etc.)
-│
-├── db/                      # [LEGADO] Schemas Drizzle — nao usado pelo app
-│   ├── schema/              # Definicoes de tabelas
-│   ├── queries/             # Queries (substituidas por Supabase client)
-│   └── migrations/          # SQL de migracao e RLS policies
-│
+â”œâ”€â”€ app/
+â”‚   â”œâ”€â”€ (auth)/              # Login, registro, forgot-password
+â”‚   â”‚   â”œâ”€â”€ login/
+â”‚   â”‚   â”œâ”€â”€ register/
+â”‚   â”‚   â””â”€â”€ forgot-password/
+â”‚   â”œâ”€â”€ (platform)/          # Area logada (com layout de navegacao)
+â”‚   â”‚   â”œâ”€â”€ admin/           # Painel admin (materias, cursos, unidades, licoes, exercicios)
+â”‚   â”‚   â”œâ”€â”€ aluno/           # Dashboard aluno (progresso, badges, ranking, tarefas, tutor IA)
+â”‚   â”‚   â”œâ”€â”€ professor/       # Painel professor (turmas, alunos, relatorios, atribuicoes)
+â”‚   â”‚   â”œâ”€â”€ materias/        # Navegacao por materias > cursos > unidades > licoes
+â”‚   â”‚   â”œâ”€â”€ licao/[id]/      # Pagina de licao (artigo, video, exercicio, quiz)
+â”‚   â”‚   â”œâ”€â”€ avaliacao/[id]/  # Avaliacoes e provas
+â”‚   â”‚   â””â”€â”€ perfil/          # Perfil do usuario (editar nome, foto, senha)
+â”‚   â”œâ”€â”€ api/                 # API Routes
+â”‚   â”‚   â”œâ”€â”€ ai/chat/         # Endpoint do tutor IA (Claude)
+â”‚   â”‚   â”œâ”€â”€ assessments/     # CRUD de avaliacoes
+â”‚   â”‚   â”œâ”€â”€ progress/        # Registro de progresso (licao, curso, exercicio)
+â”‚   â”‚   â””â”€â”€ push/            # Notificacoes push (subscribe, send)
+â”‚   â”œâ”€â”€ auth/callback/       # Callback OAuth Supabase
+â”‚   â”œâ”€â”€ explorar/            # Pagina publica de exploracao
+â”‚   â”œâ”€â”€ sobre/               # Pagina "Sobre"
+â”‚   â”œâ”€â”€ globals.css          # Estilos globais + variaveis CSS
+â”‚   â””â”€â”€ layout.tsx           # Root layout (fontes, providers, metadata)
+â”‚
+â”œâ”€â”€ components/
+â”‚   â””â”€â”€ ui/                  # 27 componentes shadcn/ui (button, card, dialog, etc.)
+â”‚
+â”œâ”€â”€ lib/
+â”‚   â”œâ”€â”€ supabase/
+â”‚   â”‚   â”œâ”€â”€ server.ts        # Supabase client para Server Components/Actions
+â”‚   â”‚   â””â”€â”€ client.ts        # Supabase client para Client Components
+â”‚   â”œâ”€â”€ ai/                  # Integracao com Anthropic Claude
+â”‚   â”œâ”€â”€ animations.ts        # Variantes Framer Motion
+â”‚   â”œâ”€â”€ constants.ts         # Constantes do app
+â”‚   â”œâ”€â”€ rate-limit.ts        # Rate limiting para APIs
+â”‚   â”œâ”€â”€ sanitize.ts          # Sanitizacao de inputs
+â”‚   â””â”€â”€ utils.ts             # Utilitarios (cn, formatDate, etc.)
+â”‚
+â”œâ”€â”€ db/                      # [LEGADO] Schemas Drizzle â€” nao usado pelo app
+â”‚   â”œâ”€â”€ schema/              # Definicoes de tabelas
+â”‚   â”œâ”€â”€ queries/             # Queries (substituidas por Supabase client)
+â”‚   â””â”€â”€ migrations/          # SQL de migracao e RLS policies
+â”‚
 sql/                         # Scripts SQL de seed
-├── seed-materias.sql        # Subjects + Courses + Units iniciais (BNCC)
-├── seed-6ano-curriculum.sql # Unidades e licoes do 6° ano
-└── seed-extracurricular-inema.sql  # LEGADO (quebrado); use apply-extracurricular-seed.ts
+â”œâ”€â”€ seed-materias.sql        # Subjects + Courses + Units iniciais (BNCC)
+â”œâ”€â”€ seed-6ano-curriculum.sql # Unidades e licoes do 6Â° ano
+â””â”€â”€ seed-extracurricular-inema.sql  # LEGADO (quebrado); use apply-extracurricular-seed.ts
 
-seed-7-8-9ano.ts             # Script TS para popular 7°-9° ano com conteudo rico
+seed-7-8-9ano.ts             # Script TS para popular 7Â°-9Â° ano com conteudo rico
 apply-extracurricular-seed.ts # Script TS para popular cursos INEMA Club
 ```
 
@@ -108,17 +114,17 @@ apply-extracurricular-seed.ts # Script TS para popular cursos INEMA Club
 | 2 | Ciencias da Natureza e suas Tecnologias | `ciencias-natureza` | #10B981 |
 | 3 | Ciencias Humanas e Sociais Aplicadas | `ciencias-humanas` | #F59E0B |
 | 4 | Linguagens e suas Tecnologias | `linguagens` | #8B5CF6 |
-| 5 | Tecnologia e Inovacao | `tecnologia-inovacao` | — |
-| 6 | Artes e Criatividade | `artes-criatividade` | — |
+| 5 | Tecnologia e Inovacao | `tecnologia-inovacao` | â€” |
+| 6 | Artes e Criatividade | `artes-criatividade` | â€” |
 
 ### Hierarquia de Conteudo
 
 ```
 Subject (Materia)
-└── Course (Curso/Disciplina) — ex: Algebra, Historia do Brasil
-    └── Unit (Unidade) — ex: Equacoes do 1° Grau (7° ano)
-        └── Lesson (Licao) — ex: O que e uma Equacao?
-            └── Lesson Content (article_body, video_url, exercise_data)
+â””â”€â”€ Course (Curso/Disciplina) â€” ex: Algebra, Historia do Brasil
+    â””â”€â”€ Unit (Unidade) â€” ex: Equacoes do 1Â° Grau (7Â° ano)
+        â””â”€â”€ Lesson (Licao) â€” ex: O que e uma Equacao?
+            â””â”€â”€ Lesson Content (article_body, video_url, exercise_data)
 ```
 
 ### Tabelas Principais
@@ -145,10 +151,10 @@ Subject (Materia)
 
 | Serie | Unidades | Licoes | Conteudo HTML |
 |-------|----------|--------|---------------|
-| 6° ano | ~15 | 48 | Estrutura apenas (sem article_body) |
-| 7° ano | 11 | 22 | HTML rico com ilustracoes SVG |
-| 8° ano | 9 | 15 | HTML rico com ilustracoes SVG |
-| 9° ano | 11 | 20 | HTML rico com ilustracoes SVG |
+| 6Â° ano | ~15 | 48 | Estrutura apenas (sem article_body) |
+| 7Â° ano | 11 | 22 | HTML rico com ilustracoes SVG |
+| 8Â° ano | 9 | 15 | HTML rico com ilustracoes SVG |
+| 9Â° ano | 11 | 20 | HTML rico com ilustracoes SVG |
 | Extracurricular | 14 | 49 | HTML completo |
 | **Total** | **~60** | **~154 com conteudo** | |
 
@@ -246,7 +252,7 @@ O projeto esta configurado para deploy automatico na Vercel:
 
 ### Aluno
 - Dashboard com progresso geral, XP, streak e estatisticas
-- Navegacao por materias → cursos → unidades → licoes
+- Navegacao por materias â†’ cursos â†’ unidades â†’ licoes
 - Visualizacao de artigos com HTML rico e ilustracoes SVG inline
 - Exercicios interativos e quizzes com feedback imediato
 - Tutor IA (Claude) para tirar duvidas sobre qualquer materia
@@ -301,3 +307,10 @@ $$ LANGUAGE sql SECURITY DEFINER STABLE;
 ## Licenca
 
 Projeto privado do Instituto INEMA.
+
+---
+
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
