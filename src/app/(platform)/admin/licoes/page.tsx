@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import { LessonsAdmin } from "./lessons-admin";
 
 export const metadata = {
-  title: "Gerenciar Licoes | INEMA Academia",
+  title: "Gerenciar Licoes | ARCKHÉ Academia",
 };
 
 export default async function AdminLessonsPage() {

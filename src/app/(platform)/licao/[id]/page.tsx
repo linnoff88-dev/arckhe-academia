@@ -17,8 +17,8 @@ export async function generateMetadata({
     .single();
   return {
     title: lesson
-      ? `${lesson.name} | INEMA Academia`
-      : "Licao | INEMA Academia",
+      ? `${lesson.name} | ARCKHÉ Academia`
+      : "Licao | ARCKHÉ Academia",
   };
 }
 

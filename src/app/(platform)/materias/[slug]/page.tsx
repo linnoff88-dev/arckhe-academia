@@ -61,8 +61,8 @@ export async function generateMetadata({
     .single();
   return {
     title: subject
-      ? `${subject.name} | INEMA Academia`
-      : "Materia | INEMA Academia",
+      ? `${subject.name} | ARCKHÉ Academia`
+      : "Materia | ARCKHÉ Academia",
   };
 }
 

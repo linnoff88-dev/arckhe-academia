@@ -280,7 +280,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto mb-14 max-w-2xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-              Por que a INEMA Academia?
+              Por que a ARCKHÉ Academia?
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
               Combinamos o melhor da pedagogia com tecnologia de ponta para criar
@@ -443,7 +443,7 @@ export default function HomePage() {
             Comece sua jornada hoje
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">
-            Milhares de alunos ja estao aprendendo na INEMA Academia.
+            Milhares de alunos ja estao aprendendo na ARCKHÉ Academia.
             Junte-se a eles e domine o curriculo brasileiro no seu ritmo.
           </p>
           <div className="mt-8">

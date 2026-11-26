@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import { BadgesPageClient } from "./badges-client";
 
 export const metadata = {
-  title: "Conquistas | INEMA Academia",
+  title: "Conquistas | ARCKHÉ Academia",
 };
 
 export default async function BadgesPage() {

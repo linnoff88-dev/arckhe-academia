@@ -22,8 +22,8 @@ const sourceSerif = Source_Serif_4({
 
 export const metadata: Metadata = {
   title: {
-    default: "INEMA Academia - Plataforma Educacional",
-    template: "%s | INEMA Academia",
+    default: "ARCKHÉ Academia - Plataforma Educacional",
+    template: "%s | ARCKHÉ Academia",
   },
   description:
     "Plataforma educacional gratuita e interativa para estudantes brasileiros. Aprenda Matematica, Ciencias, Portugues e mais com exercicios, videos e tutor IA.",
@@ -39,18 +39,18 @@ export const metadata: Metadata = {
     "plataforma educacional",
     "khan academy brasil",
   ],
-  authors: [{ name: "INEMA" }],
+  authors: [{ name: "ARCKHÉ" }],
   openGraph: {
     type: "website",
     locale: "pt_BR",
-    siteName: "INEMA Academia",
-    title: "INEMA Academia - Plataforma Educacional",
+    siteName: "ARCKHÉ Academia",
+    title: "ARCKHÉ Academia - Plataforma Educacional",
     description:
       "Aprenda no seu ritmo com exercicios interativos, videos e tutor IA. Gratuito para todos os estudantes brasileiros.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "INEMA Academia",
+    title: "ARCKHÉ Academia",
     description:
       "Plataforma educacional interativa para estudantes brasileiros.",
   },

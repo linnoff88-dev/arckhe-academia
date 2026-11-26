@@ -8,7 +8,7 @@ import { createClient } from "@/lib/supabase/server";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata = {
-  title: "Admin Dashboard | INEMA Academia",
+  title: "Admin Dashboard | ARCKHÉ Academia",
 };
 
 export default async function AdminDashboardPage() {
@@ -70,7 +70,7 @@ export default async function AdminDashboardPage() {
       <div>
         <h1 className="text-2xl font-bold tracking-tight">Dashboard</h1>
         <p className="text-muted-foreground">
-          Visao geral da plataforma INEMA Academia
+          Visao geral da plataforma ARCKHÉ Academia
         </p>
       </div>
 

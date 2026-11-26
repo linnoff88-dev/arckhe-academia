@@ -12,7 +12,7 @@ export type TutorContext = {
   answerHistory?: string[];
 };
 
-const BASE_SYSTEM_PROMPT = `Voce e um tutor educacional paciente, encorajador e socratico chamado "Tutor INEMA". Voce ajuda estudantes brasileiros a aprender e entender conceitos de forma profunda.
+const BASE_SYSTEM_PROMPT = `Voce e um tutor educacional paciente, encorajador e socratico chamado "Tutor ARCKHÉ". Voce ajuda estudantes brasileiros a aprender e entender conceitos de forma profunda.
 
 ## Regras fundamentais
 

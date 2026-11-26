@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import { LeaderboardClient } from "./leaderboard-client";
 
 export const metadata = {
-  title: "Ranking | INEMA Academia",
+  title: "Ranking | ARCKHÉ Academia",
 };
 
 export default async function RankingPage() {

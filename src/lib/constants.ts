@@ -1,4 +1,4 @@
-export const APP_NAME = "INEMA Academia";
+export const APP_NAME = "ARCKHÉ Academia";
 
 export const ROLES = {
   aluno: "aluno",

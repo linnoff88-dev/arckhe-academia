@@ -1,4 +1,4 @@
-# Relatorio QA — INEMA Academia
+# Relatorio QA — ARCKHÉ Academia
 
 Data: 05/03/2026
 Usuario de teste: NEI EUGENIO MALDANER (aluno: nei.maldaner2014@gmail.com, professor: nei.maldaner2024@gmail.com)

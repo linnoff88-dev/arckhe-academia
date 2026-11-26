@@ -2,7 +2,7 @@ import { createClient } from "@/lib/supabase/server";
 import { SubjectsAdmin } from "./subjects-admin";
 
 export const metadata = {
-  title: "Gerenciar Materias | INEMA Academia",
+  title: "Gerenciar Materias | ARCKHÉ Academia",
 };
 
 export default async function AdminSubjectsPage() {

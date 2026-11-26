@@ -1,4 +1,4 @@
-# INEMA Academia — Relatorio Final de Implementacao
+# ARCKHÉ Academia — Relatorio Final de Implementacao
 
 > Plataforma educacional inspirada na Khan Academy, focada no curriculo brasileiro (BNCC/ENEM).
 > Data de conclusao: 05/03/2026
@@ -57,7 +57,7 @@ Todas as 12 fases do plano de implementacao foram entregues com sucesso.
 
 ### FASE 0 — Setup do Projeto (9 tarefas)
 - Projeto Next.js 15 inicializado com TypeScript
-- Tailwind CSS 4 + shadcn/ui configurados com tema INEMA
+- Tailwind CSS 4 + shadcn/ui configurados com tema ARCKHÉ
 - Supabase configurado (auth, banco, storage)
 - Drizzle ORM com schema e migrations
 - Estrutura de pastas completa
@@ -277,7 +277,7 @@ NEXT_PUBLIC_SITE_URL=
 
 ```
 bbbbe1a chore: clean scaffold and establish working foundation
-bb601e4 feat: implement INEMA Academia educational platform (phases 1-10)
+bb601e4 feat: implement ARCKHÉ Academia educational platform (phases 1-10)
 6c0c666 feat: complete phases 10-12 — PWA, optimization, security, tests, deploy config
 7fe5193 fix: accessibility and responsive improvements from agent reviews
 11c78ce fix: additional accessibility improvements (ARIA, skip-to-content, contrast)

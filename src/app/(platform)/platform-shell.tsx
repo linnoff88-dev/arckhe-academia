@@ -147,7 +147,7 @@ export function PlatformShell({
         <div className="flex size-9 items-center justify-center rounded-lg bg-primary font-bold text-primary-foreground text-sm">
           IN
         </div>
-        <span className="text-lg font-bold tracking-tight">INEMA Academia</span>
+        <span className="text-lg font-bold tracking-tight">ARCKHÉ Academia</span>
       </Link>
 
       {items.map((item) => {

@@ -2,7 +2,7 @@ import { createClient } from "@/lib/supabase/server";
 import { ProfileForm } from "./profile-form";
 
 export const metadata = {
-  title: "Perfil | INEMA Academia",
+  title: "Perfil | ARCKHÉ Academia",
 };
 
 const gradeLevelLabels: Record<string, string> = {

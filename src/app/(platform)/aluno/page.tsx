@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import { StudentDashboardClient } from "./dashboard-client";
 
 export const metadata = {
-  title: "Painel do Aluno | INEMA Academia",
+  title: "Painel do Aluno | ARCKHÉ Academia",
 };
 
 export default async function AlunoDashboardPage() {

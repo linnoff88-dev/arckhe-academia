@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import { UnitsAdmin } from "./units-admin";
 
 export const metadata = {
-  title: "Gerenciar Unidades | INEMA Academia",
+  title: "Gerenciar Unidades | ARCKHÉ Academia",
 };
 
 export default async function AdminUnitsPage() {

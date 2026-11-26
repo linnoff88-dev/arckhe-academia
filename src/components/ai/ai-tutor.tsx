@@ -138,7 +138,7 @@ export function AiTutor({
               <div className="flex items-center gap-2">
                 <MessageCircle className="size-5" />
                 <div>
-                  <h3 className="text-sm font-semibold">Tutor INEMA</h3>
+                  <h3 className="text-sm font-semibold">Tutor ARCKHÉ</h3>
                   <p className="text-[11px] opacity-80">
                     {isLoading ? "Pensando..." : "Estou aqui para ajudar!"}
                   </p>

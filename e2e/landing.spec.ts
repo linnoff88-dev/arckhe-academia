@@ -4,7 +4,7 @@ test.describe("Landing Page", () => {
   test("should load and show hero section", async ({ page }) => {
     await page.goto("/");
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page).toHaveTitle(/INEMA Academia/i);
+    await expect(page).toHaveTitle(/ARCKHÉ Academia/i);
   });
 
   test("should have navigation links", async ({ page }) => {

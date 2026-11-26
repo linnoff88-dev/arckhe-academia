@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import { AvatarSelector } from "./avatar-selector";
 
 export const metadata = {
-  title: "Avatares | INEMA Academia",
+  title: "Avatares | ARCKHÉ Academia",
 };
 
 export default async function AvatarsPage() {

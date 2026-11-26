@@ -50,8 +50,8 @@ export async function generateMetadata({
     .single();
   return {
     title: course
-      ? `${course.name} | INEMA Academia`
-      : "Curso | INEMA Academia",
+      ? `${course.name} | ARCKHÉ Academia`
+      : "Curso | ARCKHÉ Academia",
   };
 }
 

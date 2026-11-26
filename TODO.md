@@ -1,4 +1,4 @@
-# INEMA Academia — Plano de Implementacao
+# ARCKHÉ Academia — Plano de Implementacao
 
 > Plataforma educacional inspirada na Khan Academy, focada no curriculo brasileiro (BNCC/ENEM).
 > Este arquivo gerencia todo o fluxo de execucao. Marcar [x] conforme cada item for concluido.
@@ -39,12 +39,12 @@
 > Fundacao tecnica: repositorio, estrutura de pastas, configs, banco de dados
 
 - [x] **0.1** Inicializar projeto Next.js 15 com TypeScript
-  - `npx create-next-app@latest inema-academia --typescript --tailwind --eslint --app --src-dir`
+  - `npx create-next-app@latest ARCKHÉ-academia --typescript --tailwind --eslint --app --src-dir`
   - Configurar `tsconfig.json` com path aliases (`@/`)
 
 - [x] **0.2** Configurar Tailwind CSS + shadcn/ui
   - Instalar shadcn/ui (`npx shadcn@latest init`)
-  - Definir tema customizado (cores INEMA, tipografia Inter/Source Serif 4)
+  - Definir tema customizado (cores ARCKHÉ, tipografia Inter/Source Serif 4)
   - Instalar componentes base: Button, Card, Input, Dialog, Dropdown, Avatar, Badge, Tabs, Progress, Toast
 
 - [x] **0.2.1** Instalar bibliotecas de animacao e visual
@@ -100,7 +100,7 @@
     types/              → tipos TypeScript globais
     services/           → logica de negocio
     styles/
-      design-tokens.ts  → cores, espacamentos, sombras, radii (sistema de design INEMA)
+      design-tokens.ts  → cores, espacamentos, sombras, radii (sistema de design ARCKHÉ)
   ```
 
 - [x] **0.6** Configurar ESLint + Prettier
@@ -111,7 +111,7 @@
   - Instalar `vitest` + `@testing-library/react`
   - Criar `vitest.config.ts`
 
-- [x] **0.8** Definir identidade visual INEMA
+- [x] **0.8** Definir identidade visual ARCKHÉ
   - Paleta de cores definitiva (primaria, secundaria, sucesso, erro, warning, neutros)
   - Registrar cores como CSS variables e Tailwind tokens em `design-tokens.ts`
   - Definir cor por materia (Matematica=azul, Ciencias=verde, Humanas=roxo, etc.)

@@ -81,7 +81,7 @@ export default function SobrePage() {
             <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
               Sobre a{" "}
               <span className="bg-gradient-to-r from-primary to-sky-400 bg-clip-text text-transparent">
-                INEMA Academia
+                ARCKHÉ Academia
               </span>
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground sm:text-xl">
@@ -183,7 +183,7 @@ export default function SobrePage() {
               Tecnologia Aberta
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              A INEMA Academia e um projeto open source. Qualquer pessoa pode
+              A ARCKHÉ Academia e um projeto open source. Qualquer pessoa pode
               contribuir, auditar o codigo ou adaptar a plataforma para sua instituicao.
             </p>
           </motion.div>
@@ -229,7 +229,7 @@ export default function SobrePage() {
                 </Link>
               </Button>
               <Button size="lg" variant="outline" className="gap-2 text-base" asChild>
-                <Link href="https://github.com/inema-academia" target="_blank">
+                <Link href="https://github.com/ARCKHÉ-academia" target="_blank">
                   <Code2 className="h-4 w-4" />
                   Ver no GitHub
                 </Link>

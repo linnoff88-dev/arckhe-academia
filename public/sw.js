@@ -1,10 +1,10 @@
-/// Service Worker for INEMA Academia - Offline Support
+/// Service Worker for ARCKHÉ Academia - Offline Support
 
 // v2 (0.3.0): paginas HTML nao sao mais guardadas. Antes o stale-while-revalidate
 // devolvia a pagina antiga ao recarregar (XP, progresso e licao concluida
 // desatualizados) e, em computador compartilhado da escola, deixava as paginas
 // de um aluno no cache para o proximo. Trocar o nome apaga o cache antigo.
-const CACHE_NAME = "inema-academia-v2";
+const CACHE_NAME = "ARCKHÉ-academia-v2";
 const OFFLINE_URL = "/offline";
 
 // Static assets to precache

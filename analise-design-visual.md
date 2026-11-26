@@ -1,4 +1,4 @@
-# Analise de Design e Visual — INEMA vs Khan Academy
+# Analise de Design e Visual — ARCKHÉ vs Khan Academy
 
 ---
 

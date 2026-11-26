@@ -1,6 +1,6 @@
 -- LEGADO: nao rodar. Usa coluna que nao existe mais; o seed valido e apply-extracurricular-seed.ts (revisao 19/10/2026).
 -- =============================================================
--- INEMA.CLUB Trilha Iniciantes - 4 Extracurricular Courses
+-- ARCKHÉ AI Trilha Iniciantes - 4 Extracurricular Courses
 -- FEP, ATIA, FDB → Tecnologia e Inovacao
 -- VISION → Artes e Criatividade
 -- =============================================================
@@ -501,7 +501,7 @@ INSERT INTO lessons (id, unit_id, name, slug, description, type, "order", is_act
  'Criando Imagens com Prompts', 'criando-imagens-prompts',
  'Domine a arte de escrever prompts para geradores de imagens como Midjourney e Leonardo.AI',
  'article', 2, true,
- '<h2>Prompts para Imagens</h2><p>A qualidade da imagem gerada depende diretamente da qualidade do seu prompt.</p><h3>Estrutura de um bom prompt</h3><ol><li><strong>Sujeito:</strong> O que esta na imagem (ex: "um gato siames")</li><li><strong>Acao/Pose:</strong> O que esta fazendo (ex: "sentado em uma janela")</li><li><strong>Ambiente:</strong> Onde esta (ex: "em um apartamento moderno")</li><li><strong>Estilo:</strong> Qual estetica (ex: "fotografia cinematografica, luz dourada")</li><li><strong>Detalhes tecnicos:</strong> Camera, lente, iluminacao</li></ol><h3>Dicas</h3><ul><li>Seja especifico: "golden retriever puppy" > "dog"</li><li>Use referencias de estilo: "in the style of Studio Ghibli"</li><li>Especifique o que NAO quer com negative prompts</li></ul>'),
+ '<h2>Prompts para Imagens</h2><p>A qualidade da imagem gerada depende diretamente da qualidade do seu prompt.</p><h3>Estrutura de um bom prompt</h3><ol><li><strong>Sujeito:</strong> O que esta na imagem (ex: "um gato siames")</li><li><strong>Acao/Pose:</strong> O que esta fazendo (ex: "sentado em uma janela")</li><li><strong>Ambiente:</strong> Onde esta (ex: "em um apartamento moderno")</li><li><strong>Estilo:</strong> Qual estetica (ex: "fotografia cARCKHÉtografica, luz dourada")</li><li><strong>Detalhes tecnicos:</strong> Camera, lente, iluminacao</li></ol><h3>Dicas</h3><ul><li>Seja especifico: "golden retriever puppy" > "dog"</li><li>Use referencias de estilo: "in the style of Studio Ghibli"</li><li>Especifique o que NAO quer com negative prompts</li></ul>'),
 (gen_random_uuid(),
  (SELECT id FROM units WHERE slug = 'criacao-imagens-ia'),
  'Mockups Basicos para Produtos', 'mockups-basicos-produtos',

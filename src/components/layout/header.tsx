@@ -29,7 +29,7 @@ export function Header() {
             <GraduationCap className="h-5 w-5" />
           </div>
           <span className="text-lg font-bold tracking-tight text-foreground" style={{ fontFamily: "var(--font-source-serif), serif" }}>
-            INEMA Academia
+            ARCKHÉ Academia
           </span>
         </Link>
 
@@ -70,7 +70,7 @@ export function Header() {
                 <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
                   <GraduationCap className="h-4 w-4" />
                 </div>
-                INEMA Academia
+                ARCKHÉ Academia
               </SheetTitle>
             </SheetHeader>
             <nav className="flex flex-col gap-1 px-4 pt-4">

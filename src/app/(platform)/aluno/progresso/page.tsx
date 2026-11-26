@@ -10,7 +10,7 @@ import { Progress } from "@/components/ui/progress";
 import { BookOpen, CheckCircle, Clock, Target, Zap } from "lucide-react";
 
 export const metadata = {
-  title: "Progresso | INEMA Academia",
+  title: "Progresso | ARCKHÉ Academia",
 };
 
 export default async function ProgressoPage() {

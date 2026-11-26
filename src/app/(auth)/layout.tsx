@@ -12,7 +12,7 @@ export default function AuthLayout({
           <div className="flex size-10 items-center justify-center rounded-lg bg-primary font-bold text-primary-foreground">
             IN
           </div>
-          <h1 className="text-2xl font-bold tracking-tight">INEMA Academia</h1>
+          <h1 className="text-2xl font-bold tracking-tight">ARCKHÉ Academia</h1>
         </div>
         <p className="text-sm text-muted-foreground">
           Plataforma educacional para o seu futuro

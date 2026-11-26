@@ -63,7 +63,7 @@ const TECH_SUBJECT_ID = "a1000000-0000-0000-0000-000000000005";
 const ARTS_SUBJECT_ID = "a1000000-0000-0000-0000-000000000007";
 
 async function main() {
-  console.log("=== Seeding Extracurricular Courses from INEMA.CLUB ===\n");
+  console.log("=== Seeding Extracurricular Courses from ARCKHÉ AI ===\n");
 
   // ============================================
   // COURSE 1: FEP - Engenharia de Prompts

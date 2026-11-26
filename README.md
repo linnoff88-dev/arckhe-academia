@@ -1,4 +1,4 @@
-﻿# INEMA Academia
+﻿# ARCKHÉ Academia
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,16 +8,16 @@
 
 Plataforma educacional completa para o ensino fundamental (6Â° ao 9Â° ano), baseada na BNCC, com conteudo interativo, gamificacao e acompanhamento de progresso.
 
-**URL de producao:** https://inemaacademia.vercel.app
+**URL de producao:** https://ARCKHÉacademia.vercel.app
 
 ---
 
 ## Visao Geral
 
-O INEMA Academia e uma plataforma de aprendizado online que oferece:
+O ARCKHÉ Academia e uma plataforma de aprendizado online que oferece:
 
 - **Curriculo BNCC completo** do 6Â° ao 9Â° ano (Matematica, Ciencias, Historia, Geografia, Portugues, Ingles)
-- **Cursos extracurriculares** importados do INEMA Club (Empreendedorismo, IA, Design, Proposito de Vida)
+- **Cursos extracurriculares** importados do ARCKHÉ Club (Empreendedorismo, IA, Design, Proposito de Vida)
 - **Conteudo rico** com artigos HTML ilustrados com SVG, exercicios e quizzes
 - **Gamificacao** com badges, ranking, XP e conquistas
 - **Painel do professor** para gerenciar turmas, atribuir tarefas e ver relatorios
@@ -96,10 +96,10 @@ src/
 sql/                         # Scripts SQL de seed
 â”œâ”€â”€ seed-materias.sql        # Subjects + Courses + Units iniciais (BNCC)
 â”œâ”€â”€ seed-6ano-curriculum.sql # Unidades e licoes do 6Â° ano
-â””â”€â”€ seed-extracurricular-inema.sql  # LEGADO (quebrado); use apply-extracurricular-seed.ts
+â””â”€â”€ seed-extracurricular-ARCKHÉ.sql  # LEGADO (quebrado); use apply-extracurricular-seed.ts
 
 seed-7-8-9ano.ts             # Script TS para popular 7Â°-9Â° ano com conteudo rico
-apply-extracurricular-seed.ts # Script TS para popular cursos INEMA Club
+apply-extracurricular-seed.ts # Script TS para popular cursos ARCKHÉ Club
 ```
 
 ---
@@ -184,8 +184,8 @@ A autenticacao usa Supabase Auth com RLS (Row Level Security). A funcao `get_my_
 
 ```bash
 # 1. Clone o repositorio
-git clone https://github.com/inematds/inemaacademia.git
-cd inemaacademia
+git clone https://github.com/linnoff88-dev/ARCKHÉacademia.git
+cd ARCKHÉacademia
 
 # 2. Instale dependencias
 pnpm install
@@ -306,7 +306,7 @@ $$ LANGUAGE sql SECURITY DEFINER STABLE;
 
 ## Licenca
 
-Projeto privado do Instituto INEMA.
+Projeto privado do Instituto ARCKHÉ.
 
 ---
 

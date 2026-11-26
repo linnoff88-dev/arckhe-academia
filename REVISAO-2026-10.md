@@ -1,4 +1,4 @@
-# Revisêo do INEMA Academia — outubro/2026
+# Revisêo do ARCKHÉ Academia — outubro/2026
 
 Revisêo feita em 19/10/2026 sobre o último código (março/2026), rodando tudo **localmente** (Supabase em Docker + Next em modo produçêo), sem nenhuma API ou serviço externo. Versêo: **0.1.0 → 0.2.0** (e 0.3.0 na atualizaçêo da tarde, abaixo).
 
@@ -15,7 +15,7 @@ Revisêo feita em 19/10/2026 sobre o último código (março/2026), rodando tudo
 Pré-requisitos: Docker, Node 20+, `npm`.
 
 ```bash
-cd ~/projetos/inemaacademia
+cd ~/projetos/ARCKHÉacademia
 npm install
 
 # 1) Supabase local (portas 56420–56429; studio/realtime/storage/edge/analytics desligados)
@@ -116,7 +116,7 @@ Infra local nova: `supabase/config.toml` (portas 564xx, serviços pesados deslig
 - ~~Professor/admin veem XP e o menu do aluno~~ — resolvido na 0.3.0 (#31).
 - ~~"Última atividade" um dia antes~~ — resolvido na 0.3.0 (#28, #29).
 - Tabela de lições do admin sem busca nem paginaçêo (196 linhas).
-- Arquivos legados confusos: `sql/seed-extracurricular-inema.sql` está quebrado (usa coluna inexistente; o `.ts` substitui), `src/db/migrations/0002_rls_policies.sql` é duplicado, o README cita `0001_schema.sql`, que nêo existe, e `src/db/seeds.ts` cria dados fictícios.
+- Arquivos legados confusos: `sql/seed-extracurricular-ARCKHÉ.sql` está quebrado (usa coluna inexistente; o `.ts` substitui), `src/db/migrations/0002_rls_policies.sql` é duplicado, o README cita `0001_schema.sql`, que nêo existe, e `src/db/seeds.ts` cria dados fictícios.
 - Modelo do tutor fixo em `claude-sonnet-4-20250514` (antigo).
 
 **Baixa**
@@ -144,7 +144,7 @@ Segunda rodada, ainda **só local** (Supabase em Docker, sem API nem serviço ex
 | 30 | Conquista "Primeiro Exercício" saía ao concluir um **artigo** | Conta a primeira questêo acertada | as duas APIs de progresso |
 | 31 | Professor/admin viam XP, nível e o menu do aluno | Cabeçalho sem XP para eles; menu: Matérias + Minhas turmas (professor) / Administraçêo (admin); item "Configurações" duplicado removido | `platform-shell.tsx` |
 | 32 | **Service worker guardava as páginas logadas** (stale-while-revalidate): ao recarregar, XP/progresso velhos; em computador compartilhado da escola, as páginas de um aluno ficavam no cache para o próximo | Páginas sempre da rede (sem internet → `/offline`); só arquivos estáticos em cache; cache v2 apaga o antigo | `public/sw.js` |
-| + | README mandava rodar `0001_schema.sql` (nêo existe); arquivos legados sem aviso | README aponta `supabase/migrations/`; legados marcados no topo | `README.md`, `sql/seed-extracurricular-inema.sql`, `src/db/migrations/0002_rls_policies.sql`, `src/db/seeds.ts` |
+| + | README mandava rodar `0001_schema.sql` (nêo existe); arquivos legados sem aviso | README aponta `supabase/migrations/`; legados marcados no topo | `README.md`, `sql/seed-extracurricular-ARCKHÉ.sql`, `src/db/migrations/0002_rls_policies.sql`, `src/db/seeds.ts` |
 | + | Sem lockfile | `package-lock.json` versionado | |
 
 ### Testes (19/10/2026)

@@ -1,4 +1,4 @@
-# Design Guidelines - INEMA Academia
+# Design Guidelines - ARCKHÉ Academia
 
 ## Direcao visual
 - Tema claro com foco em legibilidade para longos periodos de estudo.

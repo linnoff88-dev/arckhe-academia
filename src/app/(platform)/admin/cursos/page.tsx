@@ -2,7 +2,7 @@ import { createClient } from "@/lib/supabase/server";
 import { CoursesAdmin } from "./courses-admin";
 
 export const metadata = {
-  title: "Gerenciar Cursos | INEMA Academia",
+  title: "Gerenciar Cursos | ARCKHÉ Academia",
 };
 
 export default async function AdminCoursesPage() {

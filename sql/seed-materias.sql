@@ -26,7 +26,7 @@ INSERT INTO courses (id, subject_id, name, slug, description, "order", is_active
   ('b1000000-0000-0000-0000-000000000005', 'a1000000-0000-0000-0000-000000000001', 'Matematica Financeira', 'matematica-financeira', 'Juros simples e compostos, investimentos e educacao financeira', 5, true),
 
 -- === CIENCIAS DA NATUREZA ===
-  ('b1000000-0000-0000-0000-000000000010', 'a1000000-0000-0000-0000-000000000002', 'Fisica — Mecanica', 'fisica-mecanica', 'Cinematica, dinamica, energia, trabalho e gravitacao', 1, true),
+  ('b1000000-0000-0000-0000-000000000010', 'a1000000-0000-0000-0000-000000000002', 'Fisica — Mecanica', 'fisica-mecanica', 'CARCKHÉtica, dinamica, energia, trabalho e gravitacao', 1, true),
   ('b1000000-0000-0000-0000-000000000011', 'a1000000-0000-0000-0000-000000000002', 'Fisica — Termodinamica e Ondas', 'fisica-termodinamica-ondas', 'Calor, temperatura, ondas, acustica e optica', 2, true),
   ('b1000000-0000-0000-0000-000000000012', 'a1000000-0000-0000-0000-000000000002', 'Fisica — Eletricidade e Magnetismo', 'fisica-eletricidade-magnetismo', 'Circuitos, eletrostatica, eletromagnetismo e fisica moderna', 3, true),
   ('b1000000-0000-0000-0000-000000000013', 'a1000000-0000-0000-0000-000000000002', 'Quimica Geral e Inorganica', 'quimica-geral-inorganica', 'Atomistica, tabela periodica, ligacoes quimicas e reacoes', 4, true),
@@ -86,7 +86,7 @@ INSERT INTO units (course_id, name, slug, description, "order", is_active) VALUE
 
 -- Fisica — Mecanica
 INSERT INTO units (course_id, name, slug, description, "order", is_active) VALUES
-  ('b1000000-0000-0000-0000-000000000010', 'Cinematica', 'cinematica', 'MRU, MRUV, queda livre e lancamento de projeteis', 1, true),
+  ('b1000000-0000-0000-0000-000000000010', 'CARCKHÉtica', 'cARCKHÉtica', 'MRU, MRUV, queda livre e lancamento de projeteis', 1, true),
   ('b1000000-0000-0000-0000-000000000010', 'Leis de Newton', 'leis-newton', 'Forca, massa, aceleracao, atrito e plano inclinado', 2, true),
   ('b1000000-0000-0000-0000-000000000010', 'Energia e Trabalho', 'energia-trabalho', 'Energia cinetica, potencial, conservacao e potencia', 3, true),
   ('b1000000-0000-0000-0000-000000000010', 'Gravitacao', 'gravitacao', 'Lei da gravitacao universal e leis de Kepler', 4, true);

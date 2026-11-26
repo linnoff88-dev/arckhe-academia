@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "INEMA Academia",
-    short_name: "INEMA",
+    name: "ARCKHÉ Academia",
+    short_name: "ARCKHÉ",
     description: "Plataforma educacional interativa para estudantes brasileiros",
     start_url: "/",
     display: "standalone",

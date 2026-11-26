@@ -179,7 +179,7 @@ export default function TutorPage() {
             <ArrowLeft className="size-4" />
           </Button>
           <div className="flex-1">
-            <h2 className="text-sm font-semibold">Tutor INEMA</h2>
+            <h2 className="text-sm font-semibold">Tutor ARCKHÉ</h2>
             <p className="text-xs text-muted-foreground">
               {chatLoading ? "Pensando..." : "Online"}
             </p>

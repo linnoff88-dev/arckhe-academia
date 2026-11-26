@@ -109,7 +109,7 @@ Funcionalidades:
 
 ## Onde e possivel SUPERAR a Khan Academy
 
-1. **Foco no Brasil / INEMA** — conteudo alinhado ao curriculo brasileiro (BNCC), vestibulares, ENEM. A Khan Academy em portugues e traducao, nao conteudo nativo
+1. **Foco no Brasil / ARCKHÉ** — conteudo alinhado ao curriculo brasileiro (BNCC), vestibulares, ENEM. A Khan Academy em portugues e traducao, nao conteudo nativo
 2. **Nicho especifico** — ao inves de cobrir tudo, dominar uma materia profundamente
 3. **IA desde o dia 1** — a Khan levou 15 anos para adicionar IA. Pode comecar com tutor IA integrado
 4. **Comunidade local** — interacao entre alunos, forums, grupos de estudo. A Khan e individualista

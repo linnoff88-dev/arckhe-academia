@@ -58,7 +58,7 @@ const gradeLevelLabels: Record<string, string> = {
 };
 
 export const metadata = {
-  title: "Materias | INEMA Academia",
+  title: "Materias | ARCKHÉ Academia",
 };
 
 type SubjectRow = {

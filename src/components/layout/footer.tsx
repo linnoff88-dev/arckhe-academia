@@ -23,10 +23,10 @@ const footerSections = [
   {
     title: "Contato",
     links: [
-      { label: "contato@inema.edu.br", href: "mailto:contato@inema.edu.br" },
-      { label: "GitHub", href: "https://github.com/inema-academia" },
-      { label: "Twitter / X", href: "https://x.com/inemaacademia" },
-      { label: "Instagram", href: "https://instagram.com/inemaacademia" },
+      { label: "contato@ARCKHÉ.edu.br", href: "mailto:contato@ARCKHÉ.edu.br" },
+      { label: "GitHub", href: "https://github.com/ARCKHÉ-academia" },
+      { label: "Twitter / X", href: "https://x.com/ARCKHÉacademia" },
+      { label: "Instagram", href: "https://instagram.com/ARCKHÉacademia" },
     ],
   },
 ];
@@ -43,7 +43,7 @@ export function Footer() {
                 <GraduationCap className="h-5 w-5" />
               </div>
               <span className="text-lg font-bold tracking-tight" style={{ fontFamily: "var(--font-source-serif), serif" }}>
-                INEMA Academia
+                ARCKHÉ Academia
               </span>
             </Link>
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
@@ -77,7 +77,7 @@ export function Footer() {
         {/* Copyright bar */}
         <div className="mt-10 border-t border-border/40 pt-6">
           <p className="text-center text-xs text-muted-foreground">
-            &copy; {new Date().getFullYear()} INEMA Academia. Projeto open source sob licenca MIT.
+            &copy; {new Date().getFullYear()} ARCKHÉ Academia. Projeto open source sob licenca MIT.
           </p>
         </div>
       </div>

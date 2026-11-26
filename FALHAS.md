@@ -1,4 +1,4 @@
-# FALHAS — inemaacademia
+# FALHAS — ARCKHÉacademia
 
 | data | o que quebrou | menor correçêo | prompt \| infra |
 |---|---|---|---|
