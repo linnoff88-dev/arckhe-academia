@@ -15,7 +15,7 @@ export async function loginAction(
   const password = formData.get("password") as string;
 
   if (!email || !password) {
-    return { error: "E-mail e senha são obrigatórios." };
+    return { error: "E-mail e senha sêo obrigatórios." };
   }
 
   const supabase = await createClient();
@@ -66,7 +66,7 @@ export async function registerAction(
   const gradeLevel = formData.get("gradeLevel") as string | null;
 
   if (!fullName || !email || !password) {
-    return { error: "Todos os campos são obrigatórios." };
+    return { error: "Todos os campos sêo obrigatórios." };
   }
 
   if (password.length < 6) {
@@ -119,12 +119,12 @@ export async function forgotPasswordAction(
   });
 
   if (error) {
-    return { error: "Erro ao enviar e-mail de recuperação. Tente novamente." };
+    return { error: "Erro ao enviar e-mail de recuperaçêo. Tente novamente." };
   }
 
   return {
     success:
-      "Se este e-mail estiver cadastrado, você receberá um link de recuperação.",
+      "Se este e-mail estiver cadastrado, você receberá um link de recuperaçêo.",
   };
 }
 
@@ -168,7 +168,7 @@ export async function updateProfileAction(
   } = await supabase.auth.getUser();
 
   if (!user) {
-    return { error: "Usuário não autenticado." };
+    return { error: "Usuário nêo autenticado." };
   }
 
   const { error } = await supabase
