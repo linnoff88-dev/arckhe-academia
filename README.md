@@ -13,7 +13,7 @@ Plataforma educacional completa para o ensino fundamental (6° ao 9° ano), base
 O ARCKHÉ AI Academia e uma plataforma de aprendizado online que oferece:
 
 - **Curriculo BNCC completo** do 6° ao 9° ano (Matematica, Ciencias, Historia, Geografia, Portugues, Ingles)
-- **Cursos extracurriculares** importados do ARCKHÉ AI Club (Empreendedorismo, IA, Design, Proposito de Vida)
+- **Cursos extracurriculares** importados do ARCKHÉ AI (Empreendedorismo, IA, Design, Proposito de Vida)
 - **Conteudo rico** com artigos HTML ilustrados com SVG, exercicios e quizzes
 - **Gamificacao** com badges, ranking, XP e conquistas
 - **Painel do professor** para gerenciar turmas, atribuir tarefas e ver relatorios
@@ -95,7 +95,7 @@ sql/                         # Scripts SQL de seed
 └── seed-extracurricular-arckhe.sql  # LEGADO (quebrado); use apply-extracurricular-seed.ts
 
 seed-7-8-9ano.ts             # Script TS para popular 7°-9° ano com conteudo rico
-apply-extracurricular-seed.ts # Script TS para popular cursos ARCKHÉ AI Club
+apply-extracurricular-seed.ts # Script TS para popular cursos ARCKHÉ AI
 ```
 
 ---
