@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-inemaacademia — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-inemaacademia/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-inemaacademia</h1><p>Plataforma educacional completa para o ensino fundamental (6° ao 9° ano), baseada na BNCC, com conteudo interativo, gamificacao e acompanhamento de progresso.</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-inemaacademia/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-inemaacademia/guia/">Guia</a></div>
+<div class="wrap">
+<p><a href="capa/capa.png">![arckhe-inemaacademia — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-inemaacademia/)</p>
+<h1>ARCKHÉ AI Academia</h1>
+<p>Plataforma educacional completa para o ensino fundamental (6° ao 9° ano), baseada na BNCC, com conteudo interativo, gamificacao e acompanhamento de progresso.</p>
+<p><strong>URL de producao:</strong> https://arckheacademia.vercel.app</p>
+<p>---</p>
+<h2>Visao Geral</h2>
+<p>O ARCKHÉ AI Academia e uma plataforma de aprendizado online que oferece:</p>
+<ul>
+<li><strong>Curriculo BNCC completo</strong> do 6° ao 9° ano (Matematica, Ciencias, Historia, Geografia, Portugues, Ingles)</li>
+<li><strong>Cursos extracurriculares</strong> importados do ARCKHÉ AI (Empreendedorismo, IA, Design, Proposito de Vida)</li>
+<li><strong>Conteudo rico</strong> com artigos HTML ilustrados com SVG, exercicios e quizzes</li>
+<li><strong>Gamificacao</strong> com badges, ranking, XP e conquistas</li>
+<li><strong>Painel do professor</strong> para gerenciar turmas, atribuir tarefas e ver relatorios</li>
+<li><strong>Painel administrativo</strong> para gerenciar materias, cursos e conteudo</li>
+<li><strong>Tutor IA</strong> com integracao Anthropic Claude para tirar duvidas</li>
+<li><strong>PWA</strong> com suporte offline e notificacoes push</li>
+</ul>
+<p>---</p>
+<h2>Stack Tecnologica</h2>
+<table>
+<tr><th>Camada</th><th>Tecnologia</th></tr>
+<tr><th>**Framework**</th><th>Next.js 15 (App Router, Server Components, Server Actions)</th></tr>
+<tr><th>**Linguagem**</th><th>TypeScript 5.9</th></tr>
+<tr><th>**Estilizacao**</th><th>Tailwind CSS 4 + Radix UI + shadcn/ui (27 componentes)</th></tr>
+<tr><th>**Banco de Dados**</th><th>Supabase (PostgreSQL + Auth + RLS + Storage)</th></tr>
+<tr><th>**Autenticacao**</th><th>Supabase Auth (email/senha, OAuth)</th></tr>
+<tr><th>**IA**</th><th>Anthropic Claude API (tutor inteligente)</th></tr>
+<tr><th>**Animacoes**</th><th>Framer Motion + Lottie</th></tr>
+<tr><th>**Formularios**</th><th>React Hook Form + Zod</th></tr>
+<tr><th>**Estado**</th><th>Zustand + React Query</th></tr>
+<tr><th>**Matematica**</th><th>KaTeX + MathLive</th></tr>
+<tr><th>**Testes**</th><th>Vitest + Testing Library + Playwright (E2E)</th></tr>
+<tr><th>**Deploy**</th><th>Vercel (auto-deploy do branch main)</th></tr>
+</table>
+<p>---</p>
+<h2>Estrutura do Projeto</h2>
+<pre>
+src/
+├── app/
+│   ├── (auth)/              # Login, registro, forgot-password
+│   │   ├── login/
+│   │   ├── register/
+│   │   └── forgot-password/
+│   ├── (platform)/          # Area logada (com layout de navegacao)
+│   │   ├── admin/           # Painel admin (materias, cursos, unidades, licoes, exercicios)
+│   │   ├── aluno/           # Dashboard aluno (progresso, badges, ranking, tarefas, tutor IA)
+│   │   ├── professor/       # Painel professor (turmas, alunos, relatorios, atribuicoes)
+│   │   ├── materias/        # Navegacao por materias &gt; cursos &gt; unidades &gt; licoes
+│   │   ├── licao/[id]/      # Pagina de licao (artigo, video, exercicio, quiz)
+│   │   ├── avaliacao/[id]/  # Avaliacoes e provas
+│   │   └── perfil/          # Perfil do usuario (editar nome, foto, senha)
+│   ├── api/                 # API Routes
+│   │   ├── ai/chat/         # Endpoint do tutor IA (Claude)
+│   │   ├── assessments/     # CRUD de avaliacoes
+│   │   ├── progress/        # Registro de progresso (licao, curso, exercicio)
+│   │   └── push/            # Notificacoes push (subscribe, send)
+│   ├── auth/callback/       # Callback OAuth Supabase
+│   ├── explorar/            # Pagina publica de exploracao
+│   ├── sobre/               # Pagina &quot;Sobre&quot;
+│   ├── globals.css          # Estilos globais + variaveis CSS
+│   └── layout.tsx           # Root layout (fontes, providers, metadata)
+│
+├── components/
+│   └── ui/                  # 27 componentes shadcn/ui (button, card, dialog, etc.)
+│
+├── lib/
+│   ├── supabase/
+│   │   ├── server.ts        # Supabase client para Server Components/Actions
+│   │   └── client.ts        # Supabase client para Client Components
+│   ├── ai/                  # Integracao com Anthropic Claude
+│   ├── animations.ts        # Variantes Framer Motion
+│   ├── constants.ts         # Constantes do app
+│   ├── rate-limit.ts        # Rate limiting para APIs
+│   ├── sanitize.ts          # Sanitizacao de inputs
+│   └── utils.ts             # Utilitarios (cn, formatDate, etc.)
+│
+├── db/                      # [LEGADO] Schemas Drizzle — nao usado pelo app
+│   ├── schema/              # Definicoes de tabelas
+│   ├── queries/             # Queries (substituidas por Supabase client)
+│   └── migrations/          # SQL de migracao e RLS policies
+│
+sql/                         # Scripts SQL de seed
+├── seed-materias.sql        # Subjects + Courses + Units iniciais (BNCC)
+├── seed-6ano-curriculum.sql # Unidades e licoes do 6° ano
+└── seed-extracurricular-arckhe.sql  # LEGADO (quebrado); use apply-extracurricular-seed.ts
+
+seed-7-8-9ano.ts             # Script TS para popular 7°-9° ano com conteudo rico
+apply-extracurricular-seed.ts # Script TS para popular cursos ARCKHÉ AI
+</pre>
+<p>---</p>
+<h2>Banco de Dados</h2>
+<h3>Areas do Conhecimento (Subjects)</h3>
+<table>
+<tr><th>#</th><th>Area</th><th>Slug</th><th>Cor</th></tr>
+<tr><th>1</th><th>Matematica e suas Tecnologias</th><th>`matematica`</th><th>#3B82F6</th></tr>
+<tr><th>2</th><th>Ciencias da Natureza e suas Tecnologias</th><th>`ciencias-natureza`</th><th>#10B981</th></tr>
+<tr><th>3</th><th>Ciencias Humanas e Sociais Aplicadas</th><th>`ciencias-humanas`</th><th>#F59E0B</th></tr>
+<tr><th>4</th><th>Linguagens e suas Tecnologias</th><th>`linguagens`</th><th>#8B5CF6</th></tr>
+<tr><th>5</th><th>Tecnologia e Inovacao</th><th>`tecnologia-inovacao`</th><th>—</th></tr>
+<tr><th>6</th><th>Artes e Criatividade</th><th>`artes-criatividade`</th><th>—</th></tr>
+</table>
+<h3>Hierarquia de Conteudo</h3>
+<pre>
+Subject (Materia)
+└── Course (Curso/Disciplina) — ex: Algebra, Historia do Brasil
+    └── Unit (Unidade) — ex: Equacoes do 1° Grau (7° ano)
+        └── Lesson (Licao) — ex: O que e uma Equacao?
+            └── Lesson Content (article_body, video_url, exercise_data)
+</pre>
+<h3>Tabelas Principais</h3>
+<table>
+<tr><th>Tabela</th><th>Descricao</th></tr>
+<tr><th>`profiles`</th><th>Perfis de usuario (nome, role, serie, avatar)</th></tr>
+<tr><th>`subjects`</th><th>Areas do conhecimento (BNCC)</th></tr>
+<tr><th>`courses`</th><th>Cursos/disciplinas dentro de cada area</th></tr>
+<tr><th>`units`</th><th>Unidades tematicas dentro de cada curso</th></tr>
+<tr><th>`lessons`</th><th>Licoes individuais (article, video, exercise, quiz)</th></tr>
+<tr><th>`lesson_content`</th><th>Conteudo da licao (article_body HTML, video_url, exercise_data JSON)</th></tr>
+<tr><th>`lesson_progress`</th><th>Progresso do aluno por licao</th></tr>
+<tr><th>`course_progress`</th><th>Progresso agregado por curso</th></tr>
+<tr><th>`student_stats`</th><th>Estatisticas do aluno (XP, streak, licoes completas)</th></tr>
+<tr><th>`student_enrollments`</th><th>Matriculas em cursos</th></tr>
+<tr><th>`classes`</th><th>Turmas criadas por professores</th></tr>
+<tr><th>`class_students`</th><th>Alunos em cada turma</th></tr>
+<tr><th>`assessments`</th><th>Avaliacoes/provas</th></tr>
+<tr><th>`badges`</th><th>Conquistas desbloqueaeis</th></tr>
+<tr><th>`student_badges`</th><th>Badges conquistadas por aluno</th></tr>
+</table>
+<h3>Conteudo Disponivel</h3>
+<table>
+<tr><th>Serie</th><th>Unidades</th><th>Licoes</th><th>Conteudo HTML</th></tr>
+<tr><th>6° ano</th><th>~15</th><th>48</th><th>Estrutura apenas (sem article_body)</th></tr>
+<tr><th>7° ano</th><th>11</th><th>22</th><th>HTML rico com ilustracoes SVG</th></tr>
+<tr><th>8° ano</th><th>9</th><th>15</th><th>HTML rico com ilustracoes SVG</th></tr>
+<tr><th>9° ano</th><th>11</th><th>20</th><th>HTML rico com ilustracoes SVG</th></tr>
+<tr><th>Extracurricular</th><th>14</th><th>49</th><th>HTML completo</th></tr>
+<tr><th>**Total**</th><th>**~60**</th><th>**~154 com conteudo**</th><th></th></tr>
+</table>
+<p>---</p>
+<h2>Roles e Permissoes</h2>
+<table>
+<tr><th>Role</th><th>Acesso</th></tr>
+<tr><th>`aluno`</th><th>Dashboard, materias, licoes, progresso, badges, tutor IA, perfil</th></tr>
+<tr><th>`professor`</th><th>Tudo do aluno + turmas, relatorios, atribuir tarefas, ver alunos</th></tr>
+<tr><th>`admin`</th><th>Tudo + painel admin (CRUD de materias, cursos, unidades, licoes)</th></tr>
+</table>
+<p>A autenticacao usa Supabase Auth com RLS (Row Level Security). A funcao <code>get_my_role()</code> evita recursao nas policies.</p>
+<p>---</p>
+<h2>Como Rodar Localmente</h2>
+<h3>Pre-requisitos</h3>
+<ul>
+<li>Node.js 20+</li>
+<li>pnpm</li>
+<li>Conta Supabase (projeto criado)</li>
+</ul>
+<h3>Setup</h3>
+<pre>
+# 1. Clone o repositorio
+git clone https://github.com/linnoff88-dev/arckheacademia.git
+cd arckheacademia
+
+# 2. Instale dependencias
+pnpm install
+
+# 3. Configure variaveis de ambiente
+cp .env.example .env.local
+# Preencha com suas credenciais Supabase:
+#   NEXT_PUBLIC_SUPABASE_URL=
+#   NEXT_PUBLIC_SUPABASE_ANON_KEY=
+#   SUPABASE_SERVICE_ROLE_KEY=
+#   DATABASE_URL=
+#   ANTHROPIC_API_KEY= (opcional, para tutor IA)
+
+# 4. Banco: as migracoes oficiais ficam em supabase/migrations/ (na ordem certa)
+#   Local (Docker):  npx supabase start      (aplica migrations + seeds do config.toml)
+#   Hospedado:       npx supabase link &amp;&amp; npx supabase db push
+#                    depois rode sql/seed-materias.sql, sql/migration-grade-levels.sql
+#                    e sql/seed-6ano-curriculum.sql
+#   Passo a passo completo e contas de teste: REVISAO-2026-10.md
+#   (src/db/migrations/ e o historico antigo do drizzle; nao rode no banco)
+
+# 5. (Opcional) Popule conteudo das series com HTML rico
+export $(grep -v &#x27;^#&#x27; .env.local | xargs)
+npx tsx seed-7-8-9ano.ts
+npx tsx apply-extracurricular-seed.ts
+
+# 6. Inicie o servidor de desenvolvimento
+pnpm dev
+</pre>
+<p>O app estara disponivel em <code>http://localhost:3000</code>.</p>
+<h3>Scripts Disponiveis</h3>
+<table>
+<tr><th>Comando</th><th>Descricao</th></tr>
+<tr><th>`pnpm dev`</th><th>Servidor de desenvolvimento</th></tr>
+<tr><th>`pnpm build`</th><th>Build de producao</th></tr>
+<tr><th>`pnpm start`</th><th>Servidor de producao</th></tr>
+<tr><th>`pnpm lint`</th><th>Lint com ESLint</th></tr>
+<tr><th>`pnpm test`</th><th>Testes unitarios (Vitest)</th></tr>
+<tr><th>`pnpm test:e2e`</th><th>Testes E2E (Playwright)</th></tr>
+</table>
+<p>---</p>
+<h2>Deploy (Vercel)</h2>
+<p>O projeto esta configurado para deploy automatico na Vercel:</p>
+<p>1. Conecte o repositorio GitHub a Vercel</p>
+<p>2. Configure as variaveis de ambiente no dashboard da Vercel</p>
+<p>3. Cada push no branch <code>main</code> faz deploy automatico</p>
+<p><strong>Configuracoes:</strong></p>
+<ul>
+<li>Framework: Next.js (detectado automaticamente)</li>
+<li>Build Command: <code>pnpm build</code></li>
+<li>Arquivo <code>vercel.json</code> inclui headers de seguranca (CSP, HSTS, X-Frame-Options)</li>
+</ul>
+<p>> <strong>Nota:</strong> O app usa exclusivamente a API REST do Supabase (nao conexao TCP direta), o que garante compatibilidade com o ambiente serverless da Vercel.</p>
+<p>---</p>
+<h2>Funcionalidades por Area</h2>
+<h3>Aluno</h3>
+<ul>
+<li>Dashboard com progresso geral, XP, streak e estatisticas</li>
+<li>Navegacao por materias → cursos → unidades → licoes</li>
+<li>Visualizacao de artigos com HTML rico e ilustracoes SVG inline</li>
+<li>Exercicios interativos e quizzes com feedback imediato</li>
+<li>Tutor IA (Claude) para tirar duvidas sobre qualquer materia</li>
+<li>Sistema de badges e conquistas</li>
+<li>Ranking entre alunos da turma</li>
+<li>Perfil editavel (nome, serie, avatar, senha)</li>
+</ul>
+<h3>Professor</h3>
+<ul>
+<li>Criar e gerenciar turmas</li>
+<li>Adicionar/remover alunos de turmas</li>
+<li>Atribuir licoes e avaliacoes</li>
+<li>Relatorios de progresso por turma e por aluno individual</li>
+<li>Visualizar desempenho detalhado de cada aluno</li>
+</ul>
+<h3>Admin</h3>
+<ul>
+<li>Dashboard com estatisticas (total de alunos, professores, cursos, licoes)</li>
+<li>CRUD completo de materias (subjects) com drag-and-drop para reordenar</li>
+<li>CRUD completo de cursos (courses)</li>
+<li>Gerenciamento de unidades e licoes</li>
+<li>Ativar/desativar conteudo</li>
+<li>Gerenciamento de exercicios</li>
+</ul>
+<p>---</p>
+<h2>Arquitetura de Dados</h2>
+<h3>Acesso ao Banco</h3>
+<p>Todas as queries do app usam o <strong>Supabase Client</strong> (REST API via <code>@supabase/ssr</code>):</p>
+<pre>
+// Server Component / Server Action
+import { createClient } from &quot;@/lib/supabase/server&quot;;
+const supabase = await createClient();
+const { data } = await supabase.from(&quot;lessons&quot;).select(&quot;*&quot;).eq(&quot;id&quot;, id);
+</pre>
+<p>O banco usa snake_case (<code>unit_id</code>, <code>is_active</code>). Os componentes client esperam camelCase (<code>unitId</code>, <code>isActive</code>), entao o mapeamento e feito na camada server.</p>
+<h3>RLS (Row Level Security)</h3>
+<p>Todas as tabelas tem RLS ativo. Policies usam <code>auth.uid()</code> e a funcao helper <code>get_my_role()</code> para evitar recursao:</p>
+<pre>
+CREATE FUNCTION public.get_my_role() RETURNS TEXT AS $$
+  SELECT role FROM public.profiles WHERE id = auth.uid()
+$$ LANGUAGE sql SECURITY DEFINER STABLE;
+</pre>
+<p>---</p>
+<h2>Licenca</h2>
+<p>Projeto privado do Instituto ARCKHÉ AI.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-inemaacademia">arckhe-inemaacademia</a></div>
+</body>
+</html>
