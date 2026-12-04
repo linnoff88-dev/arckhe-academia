@@ -198,7 +198,7 @@ function LoginForm() {
       </CardContent>
       <CardFooter className="justify-center">
         <p className="text-sm text-muted-foreground">
-          Nêo tem uma conta?{" "}
+          Não tem uma conta?{" "}
           <Link
             href="/register"
             className="font-medium text-primary underline-offset-4 hover:underline"

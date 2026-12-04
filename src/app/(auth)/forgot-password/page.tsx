@@ -70,7 +70,7 @@ export default function ForgotPasswordPage() {
       <CardHeader className="text-center">
         <CardTitle className="text-xl">Recuperar senha</CardTitle>
         <CardDescription>
-          Informe seu e-mail para receber um link de recuperaçêo
+          Informe seu e-mail para receber um link de recuperação
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
@@ -102,7 +102,7 @@ export default function ForgotPasswordPage() {
                   Enviando...
                 </>
               ) : (
-                "Enviar link de recuperaçêo"
+                "Enviar link de recuperação"
               )}
             </Button>
           </form>
