@@ -105,7 +105,7 @@ Subjects = areas BNCC, Courses = disciplinas individuais. Permite sobreposicao i
 
 | Curso | Descricao |
 |-------|-----------|
-| Fisica — Mecanica | CARCKHÉtica, dinamica, energia, trabalho, gravitacao |
+| Fisica — Mecanica | Cinematica, dinamica, energia, trabalho, gravitacao |
 | Fisica — Termodinamica e Ondas | Calor, temperatura, ondas, acustica, optica |
 | Fisica — Eletricidade e Magnetismo | Circuitos, eletrostatica, eletromagnetismo, fisica moderna |
 | Quimica Geral e Inorganica | Atomistica, tabela periodica, ligacoes, reacoes |
@@ -153,7 +153,7 @@ Units foram criadas para os 10 cursos mais importantes:
 | Algebra | Funcoes 1o Grau, Funcoes 2o Grau, Exp/Log, Matrizes/Sistemas |
 | Geometria | Plana, Espacial, Analitica, Trigonometria |
 | Prob/Estatistica | Analise Combinatoria, Probabilidade, Estatistica Descritiva |
-| Fisica Mecanica | CARCKHÉtica, Leis de Newton, Energia/Trabalho, Gravitacao |
+| Fisica Mecanica | Cinematica, Leis de Newton, Energia/Trabalho, Gravitacao |
 | Quimica Geral | Estrutura Atomica, Tabela Periodica, Ligacoes, Reacoes |
 | Bio Celular | Citologia, Bioquimica, Divisao Celular, Metabolismo |
 | Historia Brasil | Colonia, Imperio, Republica Velha/Vargas, Contemporaneo |
