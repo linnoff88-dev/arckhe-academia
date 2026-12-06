@@ -1,4 +1,4 @@
-[![arckhe-academia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-academia/)
+[![arckhe-academia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-academia/guia/)
 
 # ARCKHÉ AI Academia
 
