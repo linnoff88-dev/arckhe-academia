@@ -18,7 +18,7 @@ const MASTERY_CONFIG: Record<
   },
   familiar: {
     label: "Familiar",
-    color: "#F59E0B",
+    color: "#6C67BD",
     bgColor: "bg-yellow-100 dark:bg-yellow-900/30",
     percentage: 33,
     glowColor: "rgba(245, 158, 11, 0.4)",
